@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
     reactCompiler: true,
     cacheComponents: true,
+    partialPrefetching: true,
     experimental: {
         // Tailwind is atomic and this app is a single small screen, so
         // inlining the stylesheet removes a render-blocking round trip on
